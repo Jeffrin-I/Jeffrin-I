@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6366F1,100:06B6D4&height=230&section=header&text=Jeffrin%20I&fontSize=52&fontColor=F8FAFC&fontAlign=50&fontAlignY=38&desc=AI%20%26%20Machine%20Learning%20Engineer%20%E2%80%A2%20B.Tech%20AIML&descSize=18&descColor=CBD5E1&descAlign=50&descAlignY=62" alt="Jeffrin I Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6366F1,100:06B6D4&height=220&section=header&text=Jeffrin%20I&fontSize=50&fontColor=F8FAFC&fontAlign=50&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%E2%80%A2%20B.Tech%20AIML&descSize=18&descColor=CBD5E1&descAlign=50&descAlignY=62" alt="Jeffrin I Header Banner" />
 </p>
 
 <p align="center">
@@ -110,8 +110,8 @@ I am an **AI & Machine Learning Engineer** pursuing a **B.Tech in Artificial Int
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jeffrin-I&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=6366F1&text_color=CBD5E1" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeffrin-I&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=CBD5E1" height="175" alt="Top Languages" />
+  <img src="https://github-readme-stats.shion.dev/api?username=Jeffrin-I&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=6366F1&text_color=CBD5E1" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Jeffrin-I&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=CBD5E1" height="175" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -123,7 +123,7 @@ I am an **AI & Machine Learning Engineer** pursuing a **B.Tech in Artificial Int
 ### 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://portfolio-ed849o5bk-jeffrin-is-projects.vercel.app/"><b>Portfolio</b></a> •
+  <a href="https://jeffrin-portfolio-dev.vercel.app/"><b>Portfolio</b></a> •
   <a href="https://www.linkedin.com/in/jeffrin-i-686690384"><b>LinkedIn</b></a> •
   <a href="https://github.com/Jeffrin-I"><b>GitHub</b></a> •
   <a href="https://leetcode.com/u/Jeffrin_Micheal/"><b>LeetCode</b></a> •
